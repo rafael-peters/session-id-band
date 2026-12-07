@@ -1,0 +1,5 @@
+{
+  "name": "session-id-band",
+  "owner": { "name": "rafael-peters" },
+  "plugins": [{ "name": "session-id-band", "source": "./" }]
+}

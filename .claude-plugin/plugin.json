@@ -1,0 +1,6 @@
+{
+  "name": "session-id-band",
+  "version": "0.2.0",
+  "description": "Mostra o ID da sessão, o contexto e o uso de 5h e da semana numa faixa acima do prompt",
+  "types": "./types/index.d.ts"
+}
